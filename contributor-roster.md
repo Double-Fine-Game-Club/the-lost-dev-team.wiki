@@ -6,6 +6,7 @@ If anybody is keen on working on a particular aspect, please look through the [i
 * Anenome
 * Cheeseness (also known as ValiantCheese)
 * Jennifer McMurray (known on forums as JenniBee, Jenni and Jennifer)
+* lightsoda
 
 If you're not on here, feel free to add yourself!
 
