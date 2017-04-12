@@ -34,3 +34,5 @@ Please review the [[third party guidelines]] before contributing something you d
 Anything that is a derivative of existing works, or includes "intellectual property" owned by third parties (eg: stuff that might be considered "fan art") should be licenced under [[CC BY-NC|https://creativecommons.org/licenses/by-nc/4.0/]] for contribution.
 
 **Note this doesn't mean that the project will automatically accept any contributions that aren't owned by contributors. Ideally permission, licence terms, etc. should be included in commit messages.**
+
+*Portions of this document came from the Pongball Wiki.  For a list of people who contributed to the text of the original document, please see the relevant [Revisions page](https://github.com/pongball/bad-golf-community-edition/wiki/contributor-roster/_history).*
