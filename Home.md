@@ -1,4 +1,4 @@
-Welcome to the forum-downtime-funtime-adventure wiki!
+Welcome to The Lost Dev Team wiki!
 
 Game Design
 * [Design Notes](design-notes)
