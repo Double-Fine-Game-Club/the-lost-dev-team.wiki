@@ -10,6 +10,7 @@ Game Design
 Project Details
 * [Contributor Roster](contributor-roster)
 * [Contribution Guidelines](contribution-guidelines)
+* [Third Party Guidelines](third-party-guidelines)
 
 Development Notes
 * [Build Guide](build-guide)
