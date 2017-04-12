@@ -5,3 +5,5 @@ We are making the game and most of us are not lawyers. Yet we need to ensure it 
 *Clearly mention the source of any third parties in your pull request and reference the license.
 *Try not to mix your own work and the third-party work if possible. For example, if you use an external library, it will be easier to update it at a later time when a new version with fixes comes out.
 *If you need any assistance to figure things out, contact the development community here and we'll do our best to help out.
+
+''Portions of this document came from the Pongball Wiki.  For a list of people who contributed to the text of the original document, please see the relevant [https://github.com/pongball/bad-golf-community-edition/wiki/contributor-roster/_history Revisions page].''
