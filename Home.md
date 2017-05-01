@@ -1,6 +1,7 @@
 Welcome to The Lost Dev Team wiki!
 
 Game Design
+* [Programming Roadmap](design-roadmap)
 * [Design Notes](design-notes)
 * [Puzzle Dependency Charts](puzzle-dependency-charts)
 * [Work In Progress Artwork](wip-artwork)
