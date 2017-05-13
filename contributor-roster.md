@@ -8,6 +8,7 @@ If anybody is keen on working on a particular aspect, please look through the [i
 * Jennifer McMurray (known on forums as JenniBee, Jenni and Jennifer)
 * lightsoda
 * fleskesvor (also known as flesk)
+* kyle3wynn
 
 If you're not on here, feel free to add yourself!
 
